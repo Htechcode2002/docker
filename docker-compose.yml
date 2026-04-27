@@ -1,0 +1,12 @@
+services:
+  next-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: charles0202/test3-next-app
+    container_name: nextjs_web
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: always
